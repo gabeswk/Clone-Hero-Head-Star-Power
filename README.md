@@ -18,6 +18,8 @@ O processamento da câmera é executado em threads separadas da interface gráfi
 
   <img src="https://i.imgur.com/lLNygIh.png" width="600" alt="Imagem do projeto">
 </div>
+
+
 ## Funcionalidades
 
 - **Acionamento por gesto:** abaixar a cabeça envia uma única pressão da tecla de Star Power.

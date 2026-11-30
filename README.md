@@ -199,6 +199,6 @@ Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
 Estudante de Engenharia de Software, interessado em desenvolvimento de software, Python e aplicações de visão computacional.
 
 - GitHub: [@gabeswk](https://github.com/gabeswk)
-- LinkedIn: Gabriel Holanda Cunha
+- LinkedIn: [Gabriel Holanda Cunha](https://www.linkedin.com/in/gabriel-holanda-cunha-18a1352ab/)
 
 Desenvolvido como projeto de estudo e experimentação com Python, visão computacional e interação humano-computador.

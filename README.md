@@ -12,7 +12,7 @@ A aplicação captura imagens da webcam, identifica os pontos de referência do 
 
 O processamento da câmera é executado em threads separadas da interface gráfica, permitindo que a captura e o reconhecimento ocorram paralelamente à atualização da janela e sem impactar o jogo.
 <div align="center">
-  <img src="https://i.imgur.com/y4jYLct.gif" width="600" alt="Demonstração do projeto">
+  <img src="https://i.imgur.com/yfaJQcj.gif" width="600" alt="Demonstração do projeto">
 
   <br><br>
 

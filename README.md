@@ -12,8 +12,8 @@ A aplicação captura imagens da webcam, identifica os pontos de referência do 
 
 O processamento da câmera é executado em threads separadas da interface gráfica, permitindo que a captura e o reconhecimento ocorram paralelamente à atualização da janela e sem impactar o jogo.
 
-![Video1](https://imgur.com/a/3a814XS)
-![img1](https://imgur.com/a/2ulwiQ8)
+![Video1]([https://imgur.com/a/3a814XS](https://i.imgur.com/NeMYKp3.mp4))
+![img1]([https://imgur.com/a/2ulwiQ8](https://i.imgur.com/lLNygIh.png))
 ## Funcionalidades
 
 - **Acionamento por gesto:** abaixar a cabeça envia uma única pressão da tecla de Star Power.

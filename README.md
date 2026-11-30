@@ -11,9 +11,13 @@ O objetivo deste projeto é resolver um problema real de jogabilidade: em músic
 A aplicação captura imagens da webcam, identifica os pontos de referência do rosto, calcula a inclinação da cabeça e interpreta o gesto de abaixar a cabeça para enviar a tecla ao sistema operacional.
 
 O processamento da câmera é executado em threads separadas da interface gráfica, permitindo que a captura e o reconhecimento ocorram paralelamente à atualização da janela e sem impactar o jogo.
+<div align="center">
+  <img src="https://i.imgur.com/y4jYLct.gif" width="600" alt="Demonstração do projeto">
 
-![Video1]([https://imgur.com/a/3a814XS](https://i.imgur.com/NeMYKp3.mp4))
-![img1]([https://imgur.com/a/2ulwiQ8](https://i.imgur.com/lLNygIh.png))
+  <br><br>
+
+  <img src="https://i.imgur.com/lLNygIh.png" width="600" alt="Imagem do projeto">
+</div>
 ## Funcionalidades
 
 - **Acionamento por gesto:** abaixar a cabeça envia uma única pressão da tecla de Star Power.

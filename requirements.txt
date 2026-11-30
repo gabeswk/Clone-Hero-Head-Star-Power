@@ -1,0 +1,10 @@
+# Versões estáveis e compatíveis entre si (Python 3.10 – 3.11, Windows 10/11).
+# mediapipe 0.10.14 exige numpy 1.x e instala opencv-contrib-python (que já fornece o módulo cv2).
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+mediapipe==0.10.14
+# Atalhos globais (recalibrar / pausar / parada de emergência)
+pynput==1.7.7
+# Ícone de bandeja (pystray) e geração de ícones/prévia (Pillow)
+pystray==0.19.5
+Pillow==10.4.0
